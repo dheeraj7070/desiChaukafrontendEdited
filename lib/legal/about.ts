@@ -2,7 +2,7 @@ import type { LegalDoc } from "@/types/Legal";
 
 export const about: LegalDoc = {
   href: "/about",
-  title: "About Deshi Chauka",
+  title: "About Desi Chauka",
   description:
     "Bringing the forgotten flavours of Eastern India back to your table.",
   tagline: "Bringing the Forgotten Flavours of Eastern India Back to Your Table",
@@ -16,7 +16,7 @@ export const about: LegalDoc = {
         },
         {
           type: "p",
-          text: "At Deshi Chauka, we bring the authentic flavours of Bihar, Jharkhand, Eastern Uttar Pradesh and West Bengal to your modern table. From wholesome sattu and crunchy makhana to traditional thekua, regional rice, roasted grains and homemade-style pickles, every product celebrates the food heritage we grew up with and the goodness we want to preserve.",
+          text: "At Desi Chauka, we bring the authentic flavours of Bihar, Jharkhand, Eastern Uttar Pradesh and West Bengal to your modern table. From wholesome sattu and crunchy makhana to traditional thekua, regional rice, roasted grains and homemade-style pickles, every product celebrates the food heritage we grew up with and the goodness we want to preserve.",
         },
         {
           type: "p",
@@ -33,5 +33,5 @@ export const about: LegalDoc = {
       ],
     },
   ],
-  closing: "Welcome to Deshi Chauka—where every bite tells a story.",
+  closing: "Welcome to Desi Chauka—where every bite tells a story.",
 };

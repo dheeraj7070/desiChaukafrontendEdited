@@ -13,10 +13,11 @@ import {
   updateQuantity as updateQuantityAction,
   removeItemFromCart,
 } from "@/app/api/cart/cart2";
+import { useCart } from "@/components/cart/CartProvider";
 export function CartItemRow({ item }: { item: CartItem }) {
   const [pending, startTransition] = useTransition();
   const [optimisticQty, setOptimisticQty] = useOptimistic(item.quantity);
- 
+  const { refresh } = useCart();
   const hasDiscount =
     item.compareAtPriceMinor !== null &&
     item.compareAtPriceMinor > item.priceMinor;
@@ -36,13 +37,19 @@ export function CartItemRow({ item }: { item: CartItem }) {
         id: item.id,
         quantity: next,
       });
-      if (!res.ok) toast.error(res.error); // optimistic value auto-revert hogi
+      if (!res.ok) {
+        toast.error(res.error);
+      } // optimistic value auto-revert hogi
     });
   }
   function remove() {
     startTransition(async () => {
       const res = await removeItemFromCart(item.id);
-      if (!res.ok) toast.error(res.error);
+      if (!res.ok) {
+        toast.error(res.error);
+        return;
+      }
+      refresh();
     });
   }
 

@@ -1,4 +1,4 @@
-import { ProductCard } from "../component/Card";
+import { ProductCard } from "@/app/(main)/section/home/Card";
 import { getRelatedProduct } from "@/lib/product";
 
 export async function RelatedProduct({ id }: { id: string }) {

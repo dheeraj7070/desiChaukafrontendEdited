@@ -15,6 +15,8 @@ export function AddToCartButton({ product }: { product: Product }) {
   const [pending, startTransition] = useTransition();
   const action = getCardAction(product);
 
+  console.table({name:product.name, actionType: action});
+
   if (action.type === "unavailable") {
     return (
       <Button
@@ -45,7 +47,7 @@ export function AddToCartButton({ product }: { product: Product }) {
     return (
       <>
         <Button className={btn} onClick={() => setOpen(true)}>
-          Select Options
+           Options
         </Button>
         {/* Dialog tabhi mount ho jab khule, taaki har baar fresh state mile */}
         {open && (

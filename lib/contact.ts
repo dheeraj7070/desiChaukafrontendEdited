@@ -1,11 +1,11 @@
 // Single source of truth for contact details.
 // Replace the placeholders, then reuse in footer (lib/footerLinks.ts) and policy pages.
 export const CONTACT = {
-  whatsapp: "919999999999", // country code + number, no "+" or spaces
-  phoneDisplay: "+91 99999 99999",
-  phoneHref: "tel:+919999999999",
-  email: "support@desichauka.in",
-  address: ["Desi Chauka", "Your street / locality", "Patna, Bihar 800001"],
+  whatsapp: "+917011758450", // country code + number, no "+" or spaces
+  phoneDisplay: "+91 70117 58450",
+  phoneHref: "tel:+917011758450",
+  email: "Desi.chauka26@gmail.com",
+  address: ["Desi Chauka", "Your street / locality", "Delhi, India 800001"],
   hours: "Mon – Sat, 10 am to 7 pm",
   fssai: "FSSAI Lic. No. XXXXXXXXXXXXXX",
 } as const;

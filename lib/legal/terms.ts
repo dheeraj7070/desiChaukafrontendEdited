@@ -4,14 +4,14 @@ export const terms: LegalDoc = {
   href: "/terms",
   title: "Terms & Conditions",
   description:
-    "Terms of use, ordering and payment policy for Deshi Chauka customers and home chefs.",
+    "Terms of use, ordering and payment policy for Desi Chauka customers and home chefs.",
   sections: [
     {
-      title: "1. About Deshi Chauka",
+      title: "1. About Desi Chauka",
       blocks: [
         {
           type: "p",
-          text: "Deshi Chauka is a food e-commerce platform that connects customers with Indian women who prepare homemade food using traditional recipes and their cooking skills.",
+          text: "Desi Chauka is a food e-commerce platform that connects customers with Indian women who prepare homemade food using traditional recipes and their cooking skills.",
         },
         {
           type: "p",
@@ -19,7 +19,7 @@ export const terms: LegalDoc = {
         },
         {
           type: "p",
-          text: "By accessing or using the Deshi Chauka application, customers, home chefs, and other users agree to these Terms & Conditions.",
+          text: "By accessing or using the Desi Chauka application, customers, home chefs, and other users agree to these Terms & Conditions.",
         },
       ],
     },
@@ -29,12 +29,12 @@ export const terms: LegalDoc = {
         {
           type: "ul",
           items: [
-            "Food items listed on Deshi Chauka are prepared by participating women home chefs, as described in each listing.",
+            "Food items listed on Desi Chauka are prepared by participating women home chefs, as described in each listing.",
             "Home chefs must provide accurate information about food items, ingredients, prices, quantities, and preparation methods.",
             "Home chefs must comply with applicable food safety, hygiene, registration, and licensing requirements.",
             "Customers should review item descriptions and available allergen information before placing an order.",
             "Homemade food may vary slightly in taste, appearance, and presentation because it is prepared in small batches.",
-            "Deshi Chauka may verify seller information and relevant food business documents.",
+            "Desi Chauka may verify seller information and relevant food business documents.",
           ],
         },
       ],
@@ -74,7 +74,7 @@ export const terms: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Deshi Chauka may support the following payment methods, depending on availability:",
+          text: "Desi Chauka may support the following payment methods, depending on availability:",
         },
         {
           type: "ul",

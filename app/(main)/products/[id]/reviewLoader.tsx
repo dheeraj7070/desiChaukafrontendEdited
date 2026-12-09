@@ -6,6 +6,7 @@ export async function ReviewList({ productId }: { productId: string }) {
   const res = await getReviews(productId);
 
   if (!res.ok) return null;
+  if (res.data.reviews.length < 1) return null;
 
   const { reviews, averageRating, totalReviews } = res.data;
   const roundedAverage = Math.round(averageRating);

@@ -1,6 +1,6 @@
 import { renderDescriptionHtml } from "@/lib/editor/render";
 
-export function ProductDescription({ value }: { value?: unknown }) {
+export function Editor({ value }: { value?: unknown }) {
   const html = renderDescriptionHtml(value);
   if (!html) return null;
 

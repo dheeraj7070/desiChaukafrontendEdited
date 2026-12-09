@@ -87,6 +87,8 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
 
   const refresh = useCallback(async () => {
     const updated = await getCartLines();
+    console.log("cart is refreshed.. in provider");
+    console.log(updated)
     cachedLines = updated;
     setLines(updated);
     setLoaded(true);

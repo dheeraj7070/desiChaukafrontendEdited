@@ -36,7 +36,7 @@ async function cartRequest(
     console.error(`cart request failed: ${path}`, error);
     return { ok: false, error: "Network error. Please try again." };
   }
-
+   console.log('revalidating layout');
   revalidatePath("/", "layout");
   return { ok: true };
 }

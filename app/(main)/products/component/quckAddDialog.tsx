@@ -15,6 +15,7 @@ import { formatMoney } from "@/lib/format";
 import { VariantPicker } from "./variant-picker";
 import type Product from "@/types/product";
 import type { Variant } from "@/types/product";
+import { useCart } from "@/components/cart/CartProvider";
 
 type Props = {
   product: Product;
@@ -25,9 +26,12 @@ type Props = {
 const isBuyable = (v: Variant) => v.status === "active" && (v.stock ?? 1) > 0;
 
 export function QuickAddDialog({ product, open, onOpenChange }: Props) {
+   const {refresh} = useCart();
   const variants = (product.variants ?? []).filter(
     (v) => v.status === "active",
   );
+
+ 
 
   // Shuru mein pehla buyable variant select hoga
   const [selectedId, setSelectedId] = useState(
@@ -44,18 +48,20 @@ export function QuickAddDialog({ product, open, onOpenChange }: Props) {
       const res = await addToCart({
         productId: selected.productId,
         variantId: selected.id,
-        quanity: 1,
+        quantity: 1,
       });
-      if(!res) {
-        toast.error('something went wrong');
+      if (!res) {
+        toast.error("something went wrong");
         return;
-    }
-      if (res.ok) {
-        toast.success("Cart mein add ho gaya");
-        onOpenChange(false);
-      } else {
-        toast.error(res.message);
       }
+      if (!res.ok) {
+        toast.error(res.code);
+        return;
+      }
+
+      toast.success("Cart mein add ho gaya");
+      await refresh();
+      onOpenChange(false);
     });
   }
 

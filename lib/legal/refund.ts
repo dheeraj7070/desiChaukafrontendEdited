@@ -4,9 +4,9 @@ export const refundPolicy: LegalDoc = {
   href: "/refund-policy",
   title: "Replacement & Refund Policy",
   description:
-    "When and how you can request a replacement or refund for an order from Deshi Chauka.",
+    "When and how you can request a replacement or refund for an order from Desi Chauka.",
   intro: [
-    "At Deshi Chauka, we want every order to reach you in good condition and give you a great shopping experience. If you receive a damaged, defective, incorrect, or missing product, you may request a refund or replacement under the conditions mentioned below.",
+    "At Desi Chauka, we want every order to reach you in good condition and give you a great shopping experience. If you receive a damaged, defective, incorrect, or missing product, you may request a refund or replacement under the conditions mentioned below.",
   ],
   sections: [
     {
@@ -48,7 +48,7 @@ export const refundPolicy: LegalDoc = {
         },
         {
           type: "note",
-          text: "Important: Submitting a replacement request does not guarantee approval. Replacement will be provided only after verification and approval by Deshi Chauka.",
+          text: "Important: Submitting a replacement request does not guarantee approval. Replacement will be provided only after verification and approval by Desi Chauka.",
         },
       ],
     },
@@ -76,7 +76,7 @@ export const refundPolicy: LegalDoc = {
             "If an eligible order is cancelled before dispatch.",
             "If a product is unavailable after order confirmation and payment.",
             "If a verified damaged, defective, or incorrect product cannot be replaced.",
-            "If Deshi Chauka approves a refund after reviewing the complaint.",
+            "If Desi Chauka approves a refund after reviewing the complaint.",
             "If an order is successfully cancelled under our applicable cancellation terms.",
           ],
         },

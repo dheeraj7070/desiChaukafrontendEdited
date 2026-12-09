@@ -26,12 +26,12 @@ export function AddToCartButton({ product }: { product: Product }) {
               productId: product.id,
               quantity: 1,
             });
-            console.log(res);
+           
             if (!res) {
               toast.error("something went wrong");
               return;
             }
-            if (res.ok) toast.success("Cart mein add ho gaya");
+            if (res.ok) toast.success("Added to Cart.");
             else toast.error(res.error);
           })
         }
@@ -70,12 +70,12 @@ export function AddToCartButton({ product }: { product: Product }) {
             variantId: action.variantId,
             quantity: 1,
           });
-          console.log(res);
+          
           if (!res) {
             toast.error("something went wrong");
             return;
           }
-          if (res.ok) toast.success("Cart mein add ho gaya");
+          if (res.ok) toast.success("Added to cart.");
           else toast.error(res.error);
         })
       }

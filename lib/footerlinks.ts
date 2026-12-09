@@ -65,12 +65,12 @@ export const FOOTER_SOCIAL: FooterLink[] = [
   {
     id: "instagram",
     text: "Instagram",
-    location: "https://instagram.com/your-handle",
+    location: "https://www.instagram.com/chaukasangini2026",
   },
   {
     id: "facebook",
     text: "Facebook",
-    location: "https://facebook.com/your-page",
+    location: "https://www.facebook.com/people/Desi-chauka/61596445300904",
   },
   { id: "youtube", text: "YouTube", location: "" },
 ];
@@ -78,10 +78,10 @@ export const FOOTER_SOCIAL: FooterLink[] = [
 /* ---------- Contact: khali string = wo line dikhegi hi nahi ---------- */
 // TODO: apni asli details daalo
 export const FOOTER_CONTACT = {
-  phone: "+91 90000 00000",
-  whatsapp: "919000000000", // country code ke saath, bina + ya space ke
-  email: "hello@example.com",
-  address: "Bihar, India",
+  phone: "+91 70117 58450",
+  whatsapp: "+917011758450", // country code ke saath, bina + ya space ke
+  email: "Desi.chauka26@gmail.com",
+  address: "Delhi, India",
 };
 
 /* ---------- Legal: khali ho to dikhega nahi ---------- */

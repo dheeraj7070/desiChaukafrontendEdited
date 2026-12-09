@@ -37,18 +37,16 @@ import { CartProvider } from "@/components/cart/CartProvider";
 //   );
 // }
 
-
-
 export default async function StoreLayout({
   children,
 }: {
   children: React.ReactNode;
-  }) {
+}) {
   return (
     <CartProvider>
-      <Offers />
-      <Header />
-      <main className="mx-auto w-full max-w-7xl px-4 pb-16 lg:px-8">
+      <main className="mx-auto w-full max-w-7xl  md:px-4 pb-16 lg:px-8">
+        <Offers />
+        <Header />
         {children}
       </main>
       <Footer />

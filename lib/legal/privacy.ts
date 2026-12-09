@@ -5,10 +5,10 @@ export const privacyPolicy: LegalDoc = {
   href: "/privacy",
   title: "Privacy Policy",
   description:
-    "How Deshi Chauka collects, uses, stores, and protects your personal information.",
+    "How Desi Chauka collects, uses, stores, and protects your personal information.",
   effectiveDate: "03 November 2026",
   intro: [
-    "Welcome to Deshi Chauka. Your privacy is important to us. This Privacy Policy explains how we collect, use, store, and protect your personal information when you visit or make a purchase through our website or web application.",
+    "Welcome to Desi Chauka. Your privacy is important to us. This Privacy Policy explains how we collect, use, store, and protect your personal information when you visit or make a purchase through our website or web application.",
   ],
   sections: [
     {
@@ -16,7 +16,7 @@ export const privacyPolicy: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "When you use Deshi Chauka, we may collect the following information:",
+          text: "When you use Desi Chauka, we may collect the following information:",
         },
         {
           type: "ul",
@@ -67,7 +67,7 @@ export const privacyPolicy: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Deshi Chauka uses third-party payment service providers to process online payments. We do not intend to store your complete debit card, credit card, or UPI PIN details on our servers.",
+          text: "Desi Chauka uses third-party payment service providers to process online payments. We do not intend to store your complete debit card, credit card, or UPI PIN details on our servers.",
         },
         {
           type: "p",
@@ -141,7 +141,7 @@ export const privacyPolicy: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "Our website may contain links to third-party websites or services. Deshi Chauka is not responsible for the privacy practices of those external websites.",
+          text: "Our website may contain links to third-party websites or services. Desi Chauka is not responsible for the privacy practices of those external websites.",
         },
       ],
     },
@@ -173,7 +173,7 @@ export const privacyPolicy: LegalDoc = {
         {
           type: "ul",
           items: [
-            { label: "Brand:", text: "Deshi Chauka" },
+            { label: "Brand:", text: "Desi Chauka" },
             { label: "Email:", text: CONTACT.email },
             { label: "Phone:", text: CONTACT.phone },
             { label: "Address:", text: CONTACT.address },
@@ -182,5 +182,5 @@ export const privacyPolicy: LegalDoc = {
       ],
     },
   ],
-  closing: "Thank you for trusting Deshi Chauka.",
+  closing: "Thank you for trusting Desi Chauka.",
 };
